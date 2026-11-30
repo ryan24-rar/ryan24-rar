@@ -17,7 +17,7 @@
 
 ## Me Behind the Code
 
-Hey! I'm a Computer Science student at CCNY with a growing interest in backend engineering and AI infrastructure.
+I'm a Computer Science student at CCNY with a growing interest in backend engineering and AI infrastructure.
 
 I'm the kind of person who gets curious about how something works behind the scenes and ends up trying to build it myself. Sometimes it works, sometimes I spend hours debugging something that turns out to be a single line of code. That's part of the fun.
 
