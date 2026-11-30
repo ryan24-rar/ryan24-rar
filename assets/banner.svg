@@ -2,30 +2,144 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 255">
   <defs>
     <linearGradient id="bg">
-      <stop offset="0%" stop-color="#080f20"/>
-      <stop offset="100%" stop-color="#174c69"/>
+      <stop stop-color="#080f20"/>
+      <stop offset="1" stop-color="#174c69"/>
     </linearGradient>
     <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
-      <path d="M38 0H0V38" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+      <path d="M38 0H0V38" fill="none" stroke="#fff" stroke-opacity=".07"/>
     </pattern>
   </defs>
 
   <rect width="1200" height="255" fill="url(#bg)"/>
   <rect width="1200" height="255" fill="url(#grid)"/>
 
-  <text x="600" y="112" font-size="63"
-        font-weight="bold" font-family="Arial, sans-serif"
-        fill="#ffffff" text-anchor="middle">
+  <!-- Network connections -->
+  <g fill="none" stroke="#38bdf8" opacity=".35" stroke-width="1.5">
+    <path d="M0 35H95L165 110H310"/>
+    <path d="M0 180H75L140 130H310"/>
+    <path d="M1200 35H1105L1035 110H890"/>
+    <path d="M1200 180H1125L1060 130H890"/>
+
+    <!-- Server -->
+    <g transform="translate(25 57)">
+      <rect width="72" height="24" rx="4"/>
+      <rect y="30" width="72" height="24" rx="4"/>
+      <rect y="60" width="72" height="24" rx="4"/>
+      <circle cx="12" cy="12" r="3" fill="#38bdf8"/>
+      <circle cx="12" cy="42" r="3" fill="#38bdf8"/>
+      <circle cx="12" cy="72" r="3" fill="#38bdf8"/>
+      <path d="M44 12H60M44 42H60M44 72H60"/>
+    </g>
+
+    <!-- Database -->
+    <g transform="translate(1103 57)">
+      <ellipse cx="36" cy="10" rx="36" ry="10"/>
+      <path d="M0 10V75C0 90 72 90 72 75V10
+               M0 32C0 47 72 47 72 32
+               M0 54C0 69 72 69 72 54"/>
+    </g>
+  </g>
+
+  <!-- Moving binary and code -->
+  <g fill="#7dd3fc" font-family="monospace" font-size="13" opacity=".28">
+    <text y="30">
+      01001101 10110100 01101001
+      <animate attributeName="x" from="-260" to="1200"
+               dur="18s" repeatCount="indefinite"/>
+    </text>
+    <text y="205">
+      GET /api/v1/usage · 200 OK
+      <animate attributeName="x" from="1200" to="-300"
+               dur="20s" repeatCount="indefinite"/>
+    </text>
+    <text y="62">
+      SELECT * FROM events;
+      <animate attributeName="x" from="-260" to="1200"
+               dur="24s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Moving data packets -->
+  <g fill="#7dd3fc">
+    <circle r="3">
+      <animateMotion path="M0 35H95L165 110H310"
+                     dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3">
+      <animateMotion path="M1200 180H1125L1060 130H890"
+                     dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3">
+      <animateMotion path="M0 180H75L140 130H310"
+                     dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3">
+      <animateMotion path="M1200 35H1105L1035 110H890"
+                     dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Ambient particles -->
+  <g fill="#7dd3fc">
+    <circle cx="150" cy="25" r="2">
+      <animate attributeName="opacity" values=".05;.5;.05"
+               dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="280" cy="190" r="1.5">
+      <animate attributeName="opacity" values=".05;.5;.05"
+               dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="355" cy="48" r="2">
+      <animate attributeName="opacity" values=".05;.5;.05"
+               dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="460" cy="195" r="1.5">
+      <animate attributeName="opacity" values=".05;.5;.05"
+               dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="630" cy="22" r="2">
+      <animate attributeName="opacity" values=".05;.5;.05"
+               dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="790" cy="195" r="1.5">
+      <animate attributeName="opacity" values=".05;.5;.05"
+               dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="945" cy="55" r="2">
+      <animate attributeName="opacity" values=".05;.5;.05"
+               dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1030" cy="205" r="2">
+      <animate attributeName="opacity" values=".05;.5;.05"
+               dur="5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Name and subtitle -->
+  <text x="600" y="112"
+        font-family="Arial,sans-serif"
+        font-weight="bold" font-size="63"
+        fill="white" text-anchor="middle">
     RYAN UZZAMAN
   </text>
 
-  <text x="600" y="168" font-size="27"
-        font-family="Arial, sans-serif"
-        fill="#7dd3fc" text-anchor="middle">
+  <text x="600" y="168"
+        font-family="Arial,sans-serif"
+        font-size="27" fill="#7dd3fc"
+        text-anchor="middle">
     Backend Engineering | AI Infrastructure
   </text>
 
+  <!-- Animated bottom border -->
   <path d="M0 222H300L338 240H862L900 222H1200"
         fill="none" stroke="#38bdf8"
-        stroke-width="2" stroke-opacity=".7"/>
+        stroke-width="2" opacity=".6"/>
+
+  <path d="M0 222H300L338 240H862L900 222H1200"
+        fill="none" stroke="#7dd3fc"
+        stroke-width="3" stroke-dasharray="55 1300">
+    <animate attributeName="stroke-dashoffset"
+             from="1355" to="0" dur="7s"
+             repeatCount="indefinite"/>
+  </path>
 </svg>
