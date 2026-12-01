@@ -26,3 +26,124 @@ Some of my repositories are from when I was just figuring out programming. I kee
 **Currently building:** An AI-powered bookstore that explores how artificial intelligence can make discovering books a more personalized experience.
 
 **Things I like to discover:** How the systems we use every day actually work, what makes them break, and whether I can build something like them myself.
+
+
+
+
+## The Tech Toolbox
+
+<table>
+  <tr>
+    <td width="230">
+      <br/>
+      <b>01 / Languages</b><br/>
+      <sub>The foundations</sub>
+      <br/><br/>
+    </td>
+    <td>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=py" height="45" alt="Python"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=java" height="45" alt="Java"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=cpp" height="45" alt="C++"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript"/>
+      &nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <br/>
+      <b>02 / Backend</b><br/>
+      <sub>Behind the scenes</sub>
+      <br/><br/>
+    </td>
+    <td>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=fastapi" height="45" alt="FastAPI"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=flask" height="45" alt="Flask"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=docker" height="45" alt="Docker"/>
+      &nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <br/>
+      <b>03 / Frontend</b><br/>
+      <sub>What users see</sub>
+      <br/><br/>
+    </td>
+    <td>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=react" height="45" alt="React"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=html" height="45" alt="HTML"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=css" height="45" alt="CSS"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=tailwind" height="45" alt="Tailwind CSS"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=vite" height="45" alt="Vite"/>
+      &nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <br/>
+      <b>04 / Databases</b><br/>
+      <sub>Where data lives</sub>
+      <br/><br/>
+    </td>
+    <td>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=postgres" height="45" alt="PostgreSQL"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=sqlite" height="45" alt="SQLite"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=supabase" height="45" alt="Supabase"/>
+      &nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <br/>
+      <b>05 / Dev Tools</b><br/>
+      <sub>Building and debugging</sub>
+      <br/><br/>
+    </td>
+    <td>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=git" height="45" alt="Git"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub"/>
+      &nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=vscode" height="45" alt="VS Code"/>
+      &nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <br/>
+      <b>06 / AI & LLMs</b><br/>
+      <sub>Exploring intelligence</sub>
+      <br/><br/>
+    </td>
+    <td>
+      &nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/ollama.svg" height="45" alt="Ollama"/>
+      &nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/qwen-color.svg" height="45" alt="Qwen"/>
+      &nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/llama-color.svg" height="45" alt="Llama"/>
+      &nbsp;&nbsp;
+    </td>
+  </tr>
+</table>
+
+
+
