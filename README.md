@@ -144,11 +144,6 @@ Some of my repositories are from when I was just figuring out programming. I kee
       &nbsp;&nbsp;
     </td>
   </tr>
-
-      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/llama-color.svg" height="45" alt="Llama"/>
-      &nbsp;&nbsp;
-    </td>
-  </tr>
 </table>
 
 
