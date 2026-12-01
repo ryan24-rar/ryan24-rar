@@ -126,6 +126,7 @@ Some of my repositories are from when I was just figuring out programming. I kee
       &nbsp;&nbsp;
     </td>
   </tr>
+
   <tr>
     <td>
       <br/>
@@ -135,10 +136,15 @@ Some of my repositories are from when I was just figuring out programming. I kee
     </td>
     <td>
       &nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/ollama.svg" height="45" alt="Ollama"/>
+      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/ollama.svg" width="45" height="45" alt="Ollama"/>
       &nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/qwen-color.svg" height="45" alt="Qwen"/>
+      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/qwen-color.svg" width="45" height="45" alt="Qwen"/>
       &nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/meta-color.svg" width="45" height="45" alt="Meta Llama"/>
+      &nbsp;&nbsp;
+    </td>
+  </tr>
+
       <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/llama-color.svg" height="45" alt="Llama"/>
       &nbsp;&nbsp;
     </td>
